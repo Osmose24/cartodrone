@@ -36,3 +36,382 @@
 
 
 /* ===== RESPONSIVE ===== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+  background-color: #FAFAF5;
+}
+header{
+  background-color: #4A5D4E;
+  height:619px;
+  width: 100%;
+
+  
+}
+.header1{
+  display: flex;
+  padding-bottom: 30px;
+  text-decoration: none;
+}
+
+nav .header{
+  display: flex;
+  text-decoration: none;
+  gap: 40px;
+  margin-left: 300px;
+  margin-top: 60px;
+}
+.header{
+  float:left;
+  display:flex;
+  justify-content: center;
+  align-items: center; 
+}
+.header li{
+  list-style: none;
+  font-size:16px;
+}
+.header li a{
+  text-decoration: none;
+  color:white;
+  font-weight: bold;
+  transition: 0.5s eas-in-out;
+ 
+}
+.header li a:hover{
+color:white;
+padding:20px;
+font-weight: bold;
+border-radius: 15px;
+background-color: orangered;
+
+}
+
+.kkj{
+  display:flex;
+  justify-content: space-between;
+  
+  color: white;
+  padding-left: 10%;
+}
+
+.header2{
+  display: flex;
+  flex-direction: column;
+  gap: 65px;
+ 
+}
+.header21{
+ display: flex;
+ gap: 20px;
+ align-items: center;
+}
+.header22{
+  display:flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.image img{
+  padding-bottom: 61px;
+  border-top-left-radius: 100px;
+}
+h1{
+  font-size: 36px;
+}
+h2{
+  font-size: 32px;
+}
+p{
+  font-size: 16px;
+}
+.header23{
+  position: relative;
+}
+.header23 a{
+  text-decoration: none;
+  background-color: #46E837;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 40px;
+    padding: 10px 20px;
+    top: 50px;
+    border-radius: 15px;
+    position: absolute;
+    right:-10px;
+     transition: 0.5s eas-in-out;
+}
+.header23 a:hover{
+padding:20px;
+background-color: orangered;
+transform: rotate(10deg);
+}
+
+.Yvan{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 15px;
+  padding: 50px 0;
+  font-weight: bold;
+}
+.Yvan h3{
+  font-size: 24px;
+  color:#17970B;
+}
+.section1{
+  display: flex;
+  object-fit: cover;
+  gap:55px;
+  padding:40px;
+}
+.section1 .section11 .clique{
+  width: 303px;
+  height: 350px;
+  border-radius: 1rem;
+  box-shadow: 5px 5px 30px rgba(0,0,0,0.1);
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  background-color: white;
+  padding: 20px 20px 90px 20px;
+}
+.section1 .section11 .clique img{
+object-fit: cover;
+height: 100%;
+width: 100%;
+border-radius: 1rem;
+transition: 0.5s;
+}
+.section1 .section11{
+  display: flex;
+  justify-content: space-between;
+  padding:0 20px;
+  gap:60px;
+}
+.section1 .section11 .text{
+  transform: translateY(350px);
+  background-color: white;
+  padding:20px;
+  text-align: center;
+  transition: 0.5s;
+}
+
+.section1 .section11 .text h3{
+font-size:24px;
+margin-bottom: 10px;
+}
+
+.section1 .section11 .text p{
+font-size:24px;
+color:#999;
+}
+.section1 .section11 .clique:hover .text{
+transform: translateY(-120px);
+}
+
+.section1 .section11 .clique:hover{
+  transform: translateY(-60px);
+}
+.section1 h3{
+  font-size: 24px;
+}
+
+/*bloc de texte et image en vert*/
+.bloc{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 120px;
+  padding:0 60px 40px 60px;
+  background-color: #4A5D4E;
+  margin: 200px 50px 100px 50px;
+}
+.bloc img{
+  display:flex;
+  margin: 50px 50px 20px 40px;
+}
+.bloc figcaption{
+  text-align: center;
+  color:white;
+  
+
+}
+.bloc figcaption h2{
+  color: #24F011;
+  font-size: 24px;
+}
+.bloc figcaption p{
+  max-width: 750px;
+  text-align: left;
+  line-height: 1.5;
+  
+}
+
+/*le texte sous le bloc vert*/
+.gallaire{
+  text-align: center;
+}
+.gallaire h3{
+  color:#17970B;
+  font-size: 24px;
+}
+.gallaire p{
+  font-size: 16px;
+}
+
+/*les dernières images du bas*/
+
+.Dada{
+  display: flex;
+  object-fit: cover;
+  gap:60px;
+  margin: 60px 50px;
+  justify-content: space-between;
+}
+.Dada1{
+  display: flex;
+  flex-direction: column;
+  gap:80px;
+}
+.Dada1 img{
+  object-fit: cover;
+  width: 650px;
+  height: 484px;
+}
+.Dada1 a{
+  font-size: 48px;
+  text-decoration: none;
+  color:black;
+  background-color: #17970B;
+  opacity: 39px;
+  transition: 0.5s eas-in-out;
+}
+
+.Dada1 a:hover{
+  background-color: orangered;
+  transform: rotate(5deg);
+}
+.Dada2 img{
+  object-fit: cover;
+  width:726px;
+  height:924px;
+  border-top-left-radius: 100px;
+}
+/*footer*/
+footer{
+  background-color: #4A5D4E;
+  width: 100%;
+  height: 350px;
+}
+.footer{
+  justify-content: center;
+  gap:320px;
+  padding-top: 40px;
+  display: flex;
+  
+  
+}
+.service{
+  align-self: center;
+  padding-bottom: 55px;
+  color: white;
+  font-size: 16px;
+  line-height: 2.5;/*taille entre les lignes*/
+ 
+
+ 
+}
+.service a{
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+.service a:hover{
+  background-color: orangered;
+}
+.horaire{
+  align-self: center;
+  padding-bottom: 55px;
+  color: white;
+  font-size: 16px;
+  line-height: 2.5;/*taille entre les lignes*/
+ 
+}
+.contact{
+  align-self: center;
+  padding-bottom: 55px;
+  color: white;
+  font-size: 16px;
+  line-height: 2.5;
+}
+.contact a{
+text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+.contact a:hover{
+  background-color: orangered;
+}
+/*page cartographie*/
+
+.mainI{
+  padding-top: 40px;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.mainI1 img{
+  display: block;
+  width: 100%;
+  height: 600px;
+  
+}
+.mainI2{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40%;
+  padding: 50px 50px;
+  background-color: rgba(217, 217, 217,0.6);
+ 
+}
+.mainI2 h2{
+  margin: 0;
+  font-size: 60px;
+  font-weight: 700;
+}
+.main2I{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 120px;
+  padding:0 60px 40px 60px;
+  background-color: #4A5D4E;
+  margin: 40px 0;
+}
+.bloc img{
+  display:flex;
+  margin: 50px 50px 20px 40px;
+}
+.bloc figcaption{
+  text-align: center;
+  color:white;
+  
+
+}
+.bloc figcaption h2{
+  color: #24F011;
+  font-size: 24px;
+}
+.bloc figcaption p{
+  max-width: 750px;
+  text-align: left;
+  line-height: 1.5;
+  
+}
